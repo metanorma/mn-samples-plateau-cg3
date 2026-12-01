@@ -405,5 +405,5 @@ h| 関連役割名 h| 関連役割の型及び多重度 h| 定義 {% if klass.ha
         {% if klass.has_guidance? and guidance_column -%} | {{ attr.guidance }}{%- endif %}{% if klass.has_guidance? and attr.guidance and attr.used? == "true" %}{{ guidance_row_style }}{% endif %}
     {% endunless -%}
   {%- endfor -%}
-{%- endfor -%}
+{%- endfor %}
 |===
