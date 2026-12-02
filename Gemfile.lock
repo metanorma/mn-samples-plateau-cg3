@@ -899,7 +899,7 @@ GEM
       thor (~> 1.0)
     metanorma-ribose (2.9.3)
       metanorma-generic (~> 3.5.1)
-    metanorma-standoc (3.5.39)
+    metanorma-standoc (3.5.40)
       addressable (~> 2.8)
       asciidoctor (~> 2.0.0)
       base64
@@ -959,7 +959,7 @@ GEM
       uri
     mn2pdf (2.78)
     mnconvert (1.89.0)
-    moxml (0.6.33)
+    moxml (0.6.34)
     multi_json (1.21.2)
     net-http (0.10.0)
       net-protocol (>= 0.3.0)
