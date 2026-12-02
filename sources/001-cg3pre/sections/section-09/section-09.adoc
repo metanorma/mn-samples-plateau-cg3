@@ -164,11 +164,11 @@ image::../../sources/images/EAID_4ACF6048_5E7F_4d3c_8C60_ADBD9D0F0E2C.png[]
 
 ===== ImplicitGeometry
 
-lutaml_klass_table::../../sources/xmi/plateau_all_packages_export.xmi[package="Core",name="ImplicitGeometry",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../models/20260323_CityGML_3.0_Consolidated_Draft.qea[package="Core",name="ImplicitGeometry",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 ===== TransformationMatrix4x4
 
-lutaml_klass_table::../../sources/xmi/plateau_all_packages_export.xmi[package="Core",name="TransformationMatrix4x4",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../models/20260323_CityGML_3.0_Consolidated_Draft.qea[package="Core",name="TransformationMatrix4x4",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 [[ImplicitGeometry_mimeType.xml_core]]
 ===== ImplicitGeometry_mimeType.xml
