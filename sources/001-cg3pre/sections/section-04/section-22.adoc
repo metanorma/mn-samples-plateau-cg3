@@ -63,12 +63,12 @@ lutaml_klass_table::../models/20260323_CityGML_3.0_Consolidated_Draft.qea[packag
 [[toc4_22_03_01_03]]
 ====== TexCoordList
 
-lutaml_klass_table::../../sources/xmi/plateau_all_packages_export.xmi[package="Appearance",name="TexCoordList",template="../../sources/liquid_templates/_packages_data_type.liquid",guidance="../../sources/guidance/guidance_app.yaml"]
+lutaml_klass_table::../models/20260323_CityGML_3.0_Consolidated_Draft.qea[package="Appearance",name="TexCoordList",template="../../sources/liquid_templates/_packages_data_type.liquid",guidance="../../sources/guidance/guidance_app.yaml"]
 
 [[toc4_22_03_01_04]]
 ====== TexCoordGen
 
-lutaml_klass_table::../../sources/xmi/plateau_all_packages_export.xmi[package="Appearance",name="TexCoordGen",template="../../sources/liquid_templates/_packages_data_type.liquid",guidance="../../sources/guidance/guidance_app.yaml"]
+lutaml_klass_table::../models/20260323_CityGML_3.0_Consolidated_Draft.qea[package="Appearance",name="TexCoordGen",template="../../sources/liquid_templates/_packages_data_type.liquid",guidance="../../sources/guidance/guidance_app.yaml"]
 
 [[toc4_22_03_01_05]]
 ====== X3DMaterial

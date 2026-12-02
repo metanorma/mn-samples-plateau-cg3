@@ -54,17 +54,17 @@ lutaml_klass_table::../models/20260323_CityGML_3.0_Consolidated_Draft.qea[packag
 [[toc4_28_03_01_06]]
 ====== SensorConnection
 
-lutaml_klass_table::../../sources/xmi/plateau_all_packages_export.xmi[package="Dynamizer",name="SensorConnection",template="../../sources/liquid_templates/_packages_data_type.liquid",guidance="../../sources/guidance/guidance_dyn.yaml"]
+lutaml_klass_table::../models/20260323_CityGML_3.0_Consolidated_Draft.qea[package="Dynamizer",name="SensorConnection",template="../../sources/liquid_templates/_packages_data_type.liquid",guidance="../../sources/guidance/guidance_dyn.yaml"]
 
 [[toc4_28_03_01_07]]
 ====== TimeseriesComponent
 
-lutaml_klass_table::../../sources/xmi/plateau_all_packages_export.xmi[package="Dynamizer",name="TimeseriesComponent",template="../../sources/liquid_templates/_packages_data_type.liquid",guidance="../../sources/guidance/guidance_dyn.yaml"]
+lutaml_klass_table::../models/20260323_CityGML_3.0_Consolidated_Draft.qea[package="Dynamizer",name="TimeseriesComponent",template="../../sources/liquid_templates/_packages_data_type.liquid",guidance="../../sources/guidance/guidance_dyn.yaml"]
 
 [[toc4_28_03_01_08]]
 ====== TimeValuePair
 
-lutaml_klass_table::../../sources/xmi/plateau_all_packages_export.xmi[package="Dynamizer",name="TimeValuePair",template="../../sources/liquid_templates/_packages_data_type.liquid",guidance="../../sources/guidance/guidance_dyn.yaml"]
+lutaml_klass_table::../models/20260323_CityGML_3.0_Consolidated_Draft.qea[package="Dynamizer",name="TimeValuePair",template="../../sources/liquid_templates/_packages_data_type.liquid",guidance="../../sources/guidance/guidance_dyn.yaml"]
 
 
 
