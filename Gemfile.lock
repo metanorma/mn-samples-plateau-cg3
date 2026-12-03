@@ -1,45 +1,3 @@
-GIT
-  remote: https://github.com/metanorma/metanorma-cli.git
-  revision: 792128093d90120cd04a391fa46ae9a5b3330bb8
-  branch: main
-  specs:
-    metanorma-cli (1.18.8.pre.20261126)
-      canon (>= 0.2.12)
-      expressir (~> 2.4.73)
-      git (>= 3.0)
-      isodoc (~> 3.7.18)
-      liquid (~> 5)
-      lutaml-model (~> 0.8.176)
-      metanorma (~> 2.5.25)
-      metanorma-bipm (~> 2.9.1)
-      metanorma-cc (~> 2.9.1)
-      metanorma-core (~> 0.2.9)
-      metanorma-document (~> 0.5.11)
-      metanorma-gb (~> 1.5.9)
-      metanorma-generic (~> 3.5.3)
-      metanorma-iec (~> 2.9.1)
-      metanorma-ieee (~> 1.7.2)
-      metanorma-ietf (~> 3.7.16)
-      metanorma-iho (~> 1.4.8)
-      metanorma-iso (~> 3.5.29)
-      metanorma-itu (~> 2.9.3)
-      metanorma-jis (~> 1.2.3)
-      metanorma-m3aawg (~> 2.2.6)
-      metanorma-ogc (~> 2.10.1)
-      metanorma-oiml (>= 0.1.0)
-      metanorma-plateau (~> 1.3.2)
-      metanorma-plugin-lutaml (~> 0.7.80)
-      metanorma-release (~> 0.2.27)
-      metanorma-ribose (~> 2.9.1)
-      metanorma-standoc (~> 3.5.23)
-      metanorma-taste (~> 1.1.12)
-      metanorma-un (~> 0.12.20)
-      mnconvert (~> 1.89)
-      relaton (~> 3.1.8)
-      socksify
-      suma (~> 0.5)
-      uri
-
 GEM
   remote: https://rubygems.org/
   specs:
@@ -88,58 +46,58 @@ GEM
       fractor (~> 0.1)
       thor (~> 1.3)
     camertron-eprun (2.0.1)
-    canon (0.3.129)
+    canon (0.3.131)
       diff-lcs
       json
-      leptris (~> 1.9.445)
-      moxml (~> 0.6.18)
+      leptris (~> 1.9.458)
+      moxml (~> 0.6.32)
       paint
       rainbow
       table_tennis
       thor (~> 1.4)
       unicode-name
-      yeptris (~> 0.6.85)
-    ceradoc (3.0.3)
+      yeptris (~> 0.6.101)
+    ceradoc (3.0.5)
       lutaml-model (~> 0.8.0)
       thor (~> 1.0)
-    ceradoc-adoc (2.0.39)
+    ceradoc-adoc (2.0.41)
       ceradoc (~> 3.0)
       lutaml-model (~> 0.8.0)
       parsanol (>= 1.3.123, < 2)
-    ceradoc-html (1.1.25)
+    ceradoc-html (1.1.27)
       ceradoc (~> 3.0)
       ceradoc-adoc (~> 2.0)
       leptris (~> 1.9.222)
       marcel (~> 1.0)
-      plurimath (~> 0.11)
-    ceradoc-markdown (1.0.19)
+      plurimath (>= 0.11)
+    ceradoc-markdown (1.0.20)
       ceradoc (~> 3.0)
       lutaml-model (~> 0.8.0)
       parsanol (>= 1.3.123, < 2)
-    cldr-plurals-runtime-rb (1.2.0)
     cnccs (0.1.6)
     concurrent-ruby (1.3.8)
     connection_pool (3.0.3)
-    crass (1.0.8)
+    crass (1.0.9)
     csv (3.3.7)
     debug (1.11.1)
       irb (~> 1.10)
       reline (>= 0.3.8)
-    diff-lcs (2.0.0)
+    diff-lcs (2.1.0)
     domain_name (0.7.20261117)
     down (5.6.3)
       addressable (~> 2.8)
       base64 (~> 0.3)
     drb (2.2.3)
-    ea (0.6.159)
-      benchmark
-      liquid (~> 5)
-      lutaml-model (~> 0.8.159)
-      lutaml-path
-      nokogiri (~> 1.18)
-      rubyzip (~> 3.7)
-      sqlite3
-      thor (~> 1.4)
+    ea (0.6.178)
+      benchmark (~> 0.5)
+      leptris (~> 1.9.455)
+      liquid (~> 5.14.0)
+      lutaml-model (~> 0.8.194)
+      lutaml-path (~> 0.2.4)
+      moxml (~> 0.6.28)
+      rubyzip (~> 3.7.1)
+      sqlite3 (~> 2.10.2)
+      thor (~> 1.5.0)
       xmi (~> 0.7.5)
     ebnf (2.6.0)
       base64 (~> 0.2)
@@ -183,7 +141,7 @@ GEM
       cabriolet (~> 0.2.4)
       omnizip (~> 0.3.11)
       thor (~> 1.0)
-    expressir (2.4.90)
+    expressir (2.5.3)
       base64 (>= 0.1.0)
       benchmark
       benchmark-ips
@@ -194,6 +152,141 @@ GEM
       paint
       parsanol (~> 1.5.1)
       rb_sys (~> 0.9.130)
+      ruby-progressbar (~> 1.11)
+      rubyzip (~> 3.7)
+      table_tennis
+      thor (~> 1.0)
+      yeptris (~> 0.6.69)
+    expressir (2.5.3-aarch64-linux)
+      base64 (>= 0.1.0)
+      benchmark
+      benchmark-ips
+      csv
+      liquid (~> 5)
+      lutaml-model (~> 0.8.175)
+      moxml (~> 0.6.14)
+      paint
+      parsanol (~> 1.5.1)
+      ruby-progressbar (~> 1.11)
+      rubyzip (~> 3.7)
+      table_tennis
+      thor (~> 1.0)
+      yeptris (~> 0.6.69)
+    expressir (2.5.3-aarch64-linux-musl)
+      base64 (>= 0.1.0)
+      benchmark
+      benchmark-ips
+      csv
+      liquid (~> 5)
+      lutaml-model (~> 0.8.175)
+      moxml (~> 0.6.14)
+      paint
+      parsanol (~> 1.5.1)
+      ruby-progressbar (~> 1.11)
+      rubyzip (~> 3.7)
+      table_tennis
+      thor (~> 1.0)
+      yeptris (~> 0.6.69)
+    expressir (2.5.3-arm-linux)
+      base64 (>= 0.1.0)
+      benchmark
+      benchmark-ips
+      csv
+      liquid (~> 5)
+      lutaml-model (~> 0.8.175)
+      moxml (~> 0.6.14)
+      paint
+      parsanol (~> 1.5.1)
+      ruby-progressbar (~> 1.11)
+      rubyzip (~> 3.7)
+      table_tennis
+      thor (~> 1.0)
+      yeptris (~> 0.6.69)
+    expressir (2.5.3-arm-linux-musl)
+      base64 (>= 0.1.0)
+      benchmark
+      benchmark-ips
+      csv
+      liquid (~> 5)
+      lutaml-model (~> 0.8.175)
+      moxml (~> 0.6.14)
+      paint
+      parsanol (~> 1.5.1)
+      ruby-progressbar (~> 1.11)
+      rubyzip (~> 3.7)
+      table_tennis
+      thor (~> 1.0)
+      yeptris (~> 0.6.69)
+    expressir (2.5.3-arm64-darwin)
+      base64 (>= 0.1.0)
+      benchmark
+      benchmark-ips
+      csv
+      liquid (~> 5)
+      lutaml-model (~> 0.8.175)
+      moxml (~> 0.6.14)
+      paint
+      parsanol (~> 1.5.1)
+      ruby-progressbar (~> 1.11)
+      rubyzip (~> 3.7)
+      table_tennis
+      thor (~> 1.0)
+      yeptris (~> 0.6.69)
+    expressir (2.5.3-x64-mingw-ucrt)
+      base64 (>= 0.1.0)
+      benchmark
+      benchmark-ips
+      csv
+      liquid (~> 5)
+      lutaml-model (~> 0.8.175)
+      moxml (~> 0.6.14)
+      paint
+      parsanol (~> 1.5.1)
+      ruby-progressbar (~> 1.11)
+      rubyzip (~> 3.7)
+      table_tennis
+      thor (~> 1.0)
+      yeptris (~> 0.6.69)
+    expressir (2.5.3-x86_64-darwin)
+      base64 (>= 0.1.0)
+      benchmark
+      benchmark-ips
+      csv
+      liquid (~> 5)
+      lutaml-model (~> 0.8.175)
+      moxml (~> 0.6.14)
+      paint
+      parsanol (~> 1.5.1)
+      ruby-progressbar (~> 1.11)
+      rubyzip (~> 3.7)
+      table_tennis
+      thor (~> 1.0)
+      yeptris (~> 0.6.69)
+    expressir (2.5.3-x86_64-linux)
+      base64 (>= 0.1.0)
+      benchmark
+      benchmark-ips
+      csv
+      liquid (~> 5)
+      lutaml-model (~> 0.8.175)
+      moxml (~> 0.6.14)
+      paint
+      parsanol (~> 1.5.1)
+      ruby-progressbar (~> 1.11)
+      rubyzip (~> 3.7)
+      table_tennis
+      thor (~> 1.0)
+      yeptris (~> 0.6.69)
+    expressir (2.5.3-x86_64-linux-musl)
+      base64 (>= 0.1.0)
+      benchmark
+      benchmark-ips
+      csv
+      liquid (~> 5)
+      lutaml-model (~> 0.8.175)
+      moxml (~> 0.6.14)
+      paint
+      parsanol (~> 1.5.1)
       ruby-progressbar (~> 1.11)
       rubyzip (~> 3.7)
       table_tennis
@@ -212,15 +305,16 @@ GEM
       net-http-persistent (>= 4.0.4, < 5)
     faraday-retry (2.4.0)
       faraday (~> 2.0)
-    ferrum (0.21.0)
+    ferrum (0.22.0)
       addressable (~> 2.5)
       base64 (~> 0.2)
       concurrent-ruby (~> 1.1)
       websocket-driver (~> 0.7)
     ffi (1.17.4)
+    ffi (1.17.4-arm64-darwin)
     fiber-storage (1.0.1)
     fiddle (1.1.8)
-    fontisan (0.4.53)
+    fontisan (0.4.55)
       base64
       bindata (~> 2.5)
       brotli (~> 0.5)
@@ -230,7 +324,7 @@ GEM
       moxml (~> 0.6)
       rb_sys (~> 0.9)
       thor (~> 1.3)
-    fontisan (0.4.53-aarch64-linux)
+    fontisan (0.4.55-aarch64-linux)
       base64
       bindata (~> 2.5)
       brotli (~> 0.5)
@@ -239,7 +333,7 @@ GEM
       lutaml-model (~> 0.8)
       moxml (~> 0.6)
       thor (~> 1.3)
-    fontisan (0.4.53-aarch64-linux-musl)
+    fontisan (0.4.55-aarch64-linux-musl)
       base64
       bindata (~> 2.5)
       brotli (~> 0.5)
@@ -248,7 +342,7 @@ GEM
       lutaml-model (~> 0.8)
       moxml (~> 0.6)
       thor (~> 1.3)
-    fontisan (0.4.53-arm-linux)
+    fontisan (0.4.55-arm-linux)
       base64
       bindata (~> 2.5)
       brotli (~> 0.5)
@@ -257,7 +351,7 @@ GEM
       lutaml-model (~> 0.8)
       moxml (~> 0.6)
       thor (~> 1.3)
-    fontisan (0.4.53-arm-linux-musl)
+    fontisan (0.4.55-arm-linux-musl)
       base64
       bindata (~> 2.5)
       brotli (~> 0.5)
@@ -266,7 +360,7 @@ GEM
       lutaml-model (~> 0.8)
       moxml (~> 0.6)
       thor (~> 1.3)
-    fontisan (0.4.53-arm64-darwin)
+    fontisan (0.4.55-arm64-darwin)
       base64
       bindata (~> 2.5)
       brotli (~> 0.5)
@@ -275,7 +369,7 @@ GEM
       lutaml-model (~> 0.8)
       moxml (~> 0.6)
       thor (~> 1.3)
-    fontisan (0.4.53-x64-mingw-ucrt)
+    fontisan (0.4.55-x64-mingw-ucrt)
       base64
       bindata (~> 2.5)
       brotli (~> 0.5)
@@ -284,7 +378,7 @@ GEM
       lutaml-model (~> 0.8)
       moxml (~> 0.6)
       thor (~> 1.3)
-    fontisan (0.4.53-x64-mingw32)
+    fontisan (0.4.55-x64-mingw32)
       base64
       bindata (~> 2.5)
       brotli (~> 0.5)
@@ -294,7 +388,7 @@ GEM
       moxml (~> 0.6)
       rb_sys (~> 0.9)
       thor (~> 1.3)
-    fontisan (0.4.53-x86_64-darwin)
+    fontisan (0.4.55-x86_64-darwin)
       base64
       bindata (~> 2.5)
       brotli (~> 0.5)
@@ -303,7 +397,7 @@ GEM
       lutaml-model (~> 0.8)
       moxml (~> 0.6)
       thor (~> 1.3)
-    fontisan (0.4.53-x86_64-linux)
+    fontisan (0.4.55-x86_64-linux)
       base64
       bindata (~> 2.5)
       brotli (~> 0.5)
@@ -312,7 +406,7 @@ GEM
       lutaml-model (~> 0.8)
       moxml (~> 0.6)
       thor (~> 1.3)
-    fontisan (0.4.53-x86_64-linux-musl)
+    fontisan (0.4.55-x86_64-linux-musl)
       base64
       bindata (~> 2.5)
       brotli (~> 0.5)
@@ -321,7 +415,7 @@ GEM
       lutaml-model (~> 0.8)
       moxml (~> 0.6)
       thor (~> 1.3)
-    fontist (3.0.43)
+    fontist (3.0.44)
       down (~> 5.0)
       excavate (~> 1.0, >= 1.0.3)
       fontisan (~> 0.4, >= 0.4.48)
@@ -349,7 +443,7 @@ GEM
       logger (~> 1.6)
       process_executer (~> 4.1)
       rchardet (~> 1.9)
-    glossarist (2.14.16)
+    glossarist (2.14.17)
       lutaml-model (~> 0.8.15)
       lutaml-store (~> 0.3)
       paint (~> 2.3)
@@ -361,6 +455,7 @@ GEM
       table_tennis (~> 0.0)
       tbx (~> 0.1)
       thor
+      unitsdb (~> 2.2)
       yeptris (~> 0.6.59)
     google-protobuf (4.36.2)
       bigdecimal
@@ -401,14 +496,14 @@ GEM
       graphql (>= 1.13.0)
     hana (1.3.7)
     hollaback (0.1.1)
-    html2doc (1.12.1)
+    html2doc (1.12.4)
       base64 (>= 0.1.0)
       htmlentities (~> 4.3.4)
       marcel
       metanorma-utils (>= 1.9.0)
       nokogiri (~> 1.19)
       plane1converter (~> 0.0.1)
-      plurimath (~> 0.11.6)
+      plurimath (~> 0.12.1)
       thread_safe
       uuidtools
       vectory (~> 0.10)
@@ -423,7 +518,7 @@ GEM
       thor
     image_size (3.6.0)
     io-console (0.9.5)
-    irb (1.18.0)
+    irb (1.19.0)
       pp (>= 0.6.0)
       prism (>= 1.3.0)
       rdoc (>= 4.0.0)
@@ -431,30 +526,34 @@ GEM
     iso-639 (0.3.8)
       csv
     iso639 (1.4.0)
-    isodoc (3.7.21)
+    isodoc (3.7.35)
       base64 (>= 0.1.0)
       bigdecimal
       csv
       html2doc (~> 1.12)
+      metanorma-utils (~> 2.0)
       mn-requirements (~> 0.5.0)
       mn2pdf (>= 2.13)
+      plurimath (~> 0.12)
       pubid (~> 2.0.3)
       relaton (~> 3.1.1)
+      rhoella (~> 0.1)
+      rhoella-cldr (~> 0.1)
       roman-numerals
-      rouge (~> 4.0)
+      rouge (~> 5.0)
       sassc-embedded
       singleton
       thread_safe
-      twitter_cldr (>= 6.6.0)
       uuidtools
-    isodoc-i18n (1.5.4.pre.alpha.1)
+    isodoc-i18n (1.5.6)
       base64 (>= 0.1.0)
       htmlentities (~> 4.3.4)
       japanese_calendar
       liquid (~> 5)
-      metanorma-utils (>= 1.7.0)
+      metanorma-utils (~> 2.0)
+      rhoella (~> 0.1)
+      rhoella-cldr (~> 0.1)
       roman-numerals
-      twitter_cldr
     isoics (0.1.13)
     japanese_calendar (0.4.2)
     json (3.2.0)
@@ -472,37 +571,40 @@ GEM
       hana (~> 1.3)
       regexp_parser (~> 2.0)
       simpleidn (~> 0.2)
+    ladl (0.1.5)
+      lutaml-model (~> 0.8)
+      rhoella (~> 0.1)
     latex-decode (0.5.0)
     latexmath (1.0.1)
       htmlentities (~> 4.3)
       lutaml-model (~> 0.8, >= 0.8.162)
       parsanol (~> 1.3, >= 1.3.134)
     lens_core (0.1.0)
-    leptris (1.9.446.0)
+    leptris (1.9.458.0)
       ffi (~> 1.15)
-    leptris (1.9.446.0-aarch64-linux)
+    leptris (1.9.458.0-aarch64-linux)
       ffi (~> 1.15)
-    leptris (1.9.446.0-aarch64-linux-musl)
+    leptris (1.9.458.0-aarch64-linux-musl)
       ffi (~> 1.15)
-    leptris (1.9.446.0-arm-linux)
+    leptris (1.9.458.0-arm-linux)
       ffi (~> 1.15)
-    leptris (1.9.446.0-arm-linux-musl)
+    leptris (1.9.458.0-arm-linux-musl)
       ffi (~> 1.15)
-    leptris (1.9.446.0-arm64-darwin)
+    leptris (1.9.458.0-arm64-darwin)
       ffi (~> 1.15)
-    leptris (1.9.446.0-ppc64le-linux)
+    leptris (1.9.458.0-ppc64le-linux)
       ffi (~> 1.15)
-    leptris (1.9.446.0-s390x-linux-musl)
+    leptris (1.9.458.0-s390x-linux-musl)
       ffi (~> 1.15)
-    leptris (1.9.446.0-x64-mingw-ucrt)
+    leptris (1.9.458.0-x64-mingw-ucrt)
       ffi (~> 1.15)
-    leptris (1.9.446.0-x64-mingw32)
+    leptris (1.9.458.0-x64-mingw32)
       ffi (~> 1.15)
-    leptris (1.9.446.0-x86_64-darwin)
+    leptris (1.9.458.0-x86_64-darwin)
       ffi (~> 1.15)
-    leptris (1.9.446.0-x86_64-linux)
+    leptris (1.9.458.0-x86_64-linux)
       ffi (~> 1.15)
-    leptris (1.9.446.0-x86_64-linux-musl)
+    leptris (1.9.458.0-x86_64-linux-musl)
       ffi (~> 1.15)
     libpng (1.6.58.6)
       ffi (~> 1.0)
@@ -529,16 +631,18 @@ GEM
     liquid (5.14.0)
       bigdecimal
       strscan (>= 3.1.1)
-    loc_mods (0.3.0)
-      lutaml-model (~> 0.8.0)
+    loc_marc (0.2.0)
       nokogiri
+      shale
+    loc_mods (0.3.1)
+      loc_marc (~> 0.2)
+      lutaml-model (~> 0.8.0)
       thor
     logger (1.7.0)
-    lutaml (0.11.9)
-      lutaml-model (~> 0.8.159)
+    lutaml (0.11.10)
+      lutaml-model (~> 0.8.188)
       lutaml-uml (~> 1.0)
       moxml (>= 0.1.24)
-      parsanol (~> 1.5.0)
     lutaml-graphviz (0.1.0)
       lutaml
       ruby-graphviz
@@ -549,31 +653,31 @@ GEM
       lutaml-store (~> 0.3.2)
       rainbow (~> 3.1)
       yeptris (~> 0.6.51)
-    lutaml-jsonschema (0.1.29)
+    lutaml-jsonschema (0.1.30)
       json
       json_schemer (~> 2.5)
-      lutaml-model (~> 0.8.159)
+      lutaml (~> 0.11.9)
+      lutaml-model (~> 0.8.185)
       lutaml-store (~> 0.3)
       rexml (~> 3.3)
       thor (~> 1.3)
-      yeptris (~> 0.6.51)
-    lutaml-lml (0.3.8)
-      lutaml (>= 0.11.8)
-    lutaml-model (0.8.185)
+      yeptris (~> 0.6.86)
+    lutaml-model (0.8.198)
       base64 (>= 0.1.1)
       bigdecimal
       canon
       concurrent-ruby
       liquid (>= 4.0, < 6.0)
-      moxml (~> 0.6.1)
+      moxml (~> 0.6.23)
       ostruct
+      parsanol (~> 1.5.0)
       rubyzip (~> 3.7)
       thor (~> 1.4)
-    lutaml-openapi (0.1.6)
+    lutaml-openapi (0.1.7)
       json
-      lutaml-jsonschema (~> 0.1.27)
-      lutaml-model (~> 0.8.159)
-      yeptris (~> 0.6.51)
+      lutaml-jsonschema (~> 0.1.30)
+      lutaml-model (~> 0.8.185)
+      yeptris (~> 0.6.86)
     lutaml-path (0.2.4)
       lutaml-model (~> 0.8.159)
       parsanol (~> 1.3)
@@ -586,7 +690,7 @@ GEM
       rubyzip (~> 3.7)
     marcel (1.2.1)
     matrix (0.4.3)
-    mechanize (2.14.2)
+    mechanize (2.14.3)
       addressable (~> 2.8)
       base64
       domain_name (~> 0.5, >= 0.5.20190701)
@@ -600,8 +704,9 @@ GEM
       webrick (~> 1.7)
       webrobots (~> 0.1.2)
     memo_wise (1.13.0)
-    metanorma (2.5.26)
+    metanorma (2.5.30)
       asciidoctor
+      camertron-eprun
       concurrent-ruby
       csv
       fontist (~> 3.0)
@@ -614,18 +719,55 @@ GEM
       mn2pdf (~> 2)
       nokogiri
       relaton (~> 3.1.1)
-    metanorma-bipm (2.9.3)
+    metanorma-bipm (2.9.6)
       metanorma-generic (~> 3.5.1)
       metanorma-iso (>= 3.4.2)
-    metanorma-cc (2.9.2)
+      plurimath (~> 0.12)
+    metanorma-cc (2.9.5)
       metanorma-generic (~> 3.5.1)
-    metanorma-core (0.2.10)
+    metanorma-cli (1.18.11)
+      canon (>= 0.2.12)
+      expressir (~> 2.5.0)
+      git (>= 3.0)
+      isodoc (~> 3.7.28)
+      liquid (~> 5.14.0)
+      lutaml-model (~> 0.8.176)
+      metanorma (~> 2.5.30)
+      metanorma-bipm (~> 2.9.3)
+      metanorma-cc (~> 2.9.2)
+      metanorma-core (~> 0.2.15)
+      metanorma-document (~> 0.5.19)
+      metanorma-gb (~> 1.5.10)
+      metanorma-generic (~> 3.5.4)
+      metanorma-iec (~> 2.9.2)
+      metanorma-ieee (~> 1.7.3)
+      metanorma-ietf (~> 3.7.27)
+      metanorma-iho (~> 1.4.11)
+      metanorma-iso (~> 3.5.31)
+      metanorma-itu (~> 2.9.4)
+      metanorma-jis (~> 1.2.4)
+      metanorma-m3aawg (~> 2.2.7)
+      metanorma-ogc (~> 2.10.2)
+      metanorma-oiml (>= 0.1.0)
+      metanorma-plateau (~> 1.3.4)
+      metanorma-plugin-lutaml (~> 0.7.80)
+      metanorma-release (~> 0.2.27)
+      metanorma-ribose (~> 2.9.2)
+      metanorma-standoc (~> 3.5.23)
+      metanorma-taste (~> 1.1.26)
+      metanorma-un (~> 0.12.21)
+      mnconvert (~> 1.89)
+      relaton (~> 3.1.18)
+      socksify
+      suma (~> 0.5.45)
+      uri
+    metanorma-core (0.2.15)
       asciidoctor
       metanorma-taste (~> 1.1.0)
       metanorma-utils
       nokogiri (~> 1.19)
       singleton
-    metanorma-document (0.5.14)
+    metanorma-document (0.5.29)
       base64
       glossarist (~> 2.14)
       isodoc-i18n (~> 1.5)
@@ -636,39 +778,45 @@ GEM
       mml (~> 2.4)
       mn-requirements (>= 0.2.1)
       moxml (~> 0.6)
-      plurimath (~> 0.11.14)
+      plurimath (~> 0.12.1)
       pubid (~> 2.0.3)
       relaton (~> 3.1.1)
-    metanorma-gb (1.5.11)
+      sts (~> 0.6.15)
+    metanorma-gb (1.5.16)
       gb-agencies (~> 0.0.4)
       htmlentities (~> 4.3.4)
       isodoc (~> 3.7)
       metanorma-iso (>= 3.4.2)
-      twitter_cldr (>= 6.6.0)
-    metanorma-generic (3.5.3)
+      rhoella (~> 0.1)
+      rhoella-cldr (~> 0.1)
+    metanorma-generic (3.5.4)
       metanorma-standoc (>= 3.5)
-    metanorma-iec (2.9.2)
-      metanorma-iso (>= 3.4.2)
+    metanorma-iec (2.9.6)
+      ladl (~> 0.1)
+      metanorma-document (~> 0.5.17)
+      metanorma-iso (~> 3.5.32)
       pubid (~> 2.0.3)
-    metanorma-ieee (1.7.3)
+    metanorma-ieee (1.7.5)
+      metanorma-iso (>= 3.5.4)
       metanorma-standoc (>= 3.4.2)
       mnconvert (~> 1.20)
       pubid (~> 2.0.3)
-    metanorma-ietf (3.7.26)
+    metanorma-ietf (3.7.27)
       base64
-      isodoc
+      isodoc (~> 3.7)
       leptris (~> 1.9)
       metanorma-document
       metanorma-ietf-data
       metanorma-standoc (>= 3.4.2)
       relaton (~> 3.1.1)
     metanorma-ietf-data (0.2.0)
-    metanorma-iho (1.4.10)
+    metanorma-iho (1.4.13)
       metanorma-generic (~> 3.5.1)
       pubid (~> 2.0, >= 2.0.30)
-    metanorma-iso (3.5.31)
+    metanorma-iso (3.5.48)
       base64
-      metanorma-document (~> 0.5.8)
+      isodoc (~> 3.7, >= 3.7.21)
+      metanorma-document (~> 0.5.21)
       metanorma-standoc (>= 3.4.2)
       mnconvert (~> 1.14)
       pubid (~> 2.0.3)
@@ -676,40 +824,44 @@ GEM
       tokenizer (~> 0.3.0)
       unitsdb (~> 2.2.14)
       uniword (~> 1.7.6)
-    metanorma-itu (2.9.4)
+    metanorma-itu (2.9.9)
+      isodoc (>= 3.7.21)
       metanorma-iso (>= 3.4.2)
       metanorma-standoc (>= 3.4.2)
+      plurimath (~> 0.12)
       pubid (~> 2.0.3)
-      twitter_cldr (>= 3.0.0)
       tzinfo-data
-    metanorma-jis (1.2.5)
+    metanorma-jis (1.2.9)
       japanese_calendar (~> 0)
       liquid (~> 5.4)
       metanorma-iso (>= 3.4.2)
       pubid (~> 2.0.3)
       relaton (~> 3.1, >= 3.1.8)
+      rhoella (~> 0.1)
+      rhoella-cldr (~> 0.1)
       uniword (~> 1.5)
-    metanorma-m3aawg (2.2.7)
+    metanorma-m3aawg (2.2.10)
       htmlentities (~> 4.3.4)
       metanorma-generic (~> 3.5.1)
       thread_safe
     metanorma-mirror (1.0.0)
       lutaml-model (~> 0.8)
-    metanorma-ogc (2.10.2)
+    metanorma-ogc (2.10.3)
       iso-639
       metanorma-iso (>= 3.4.2)
       metanorma-plugin-openapi (~> 0.1.3)
       metanorma-standoc (>= 3.4.2)
-    metanorma-oiml (0.1.2)
+    metanorma-oiml (0.1.8)
       liquid (>= 5.0)
       lutaml-model (~> 0.8.0)
-      metanorma-document (>= 0.4.0)
+      metanorma-document (~> 0.5.17)
+      metanorma-iso (~> 3.5.33)
       metanorma-standoc (>= 3.4.2)
       mml (~> 2.3)
-      nokogiri (>= 1.16)
+      moxml (~> 0.6.0)
       sts (>= 0.5.6)
       thor (>= 1.2)
-    metanorma-plateau (1.3.4)
+    metanorma-plateau (1.3.9)
       metanorma-jis (>= 1.1.6)
     metanorma-plugin-glossarist (0.5.12)
       asciidoctor
@@ -717,36 +869,35 @@ GEM
       liquid (~> 5)
       metanorma-utils
       pubid (~> 2.0)
-    metanorma-plugin-lutaml (0.7.84)
+    metanorma-plugin-lutaml (0.7.97)
       asciidoctor
       ceradoc (~> 3.0.1)
       ceradoc-adoc (~> 2.0.38)
       ceradoc-html (~> 1.1.24)
-      ea (~> 0.6.157)
-      expressir (~> 2.3, >= 2.3.5)
+      ea (~> 0.6.176)
+      expressir (~> 2.5.0)
       isodoc (>= 3.5.0)
       liquid (~> 5)
       lutaml-graphviz
       lutaml-jsonschema (~> 0.1, >= 0.1.29)
-      lutaml-lml
-      lutaml-model (~> 0.8.156)
+      lutaml-model (~> 0.8.188)
       lutaml-uml (~> 1.0, >= 1.0.4)
       ogc-gml (~> 1.1)
-    metanorma-plugin-openapi (0.1.6)
+    metanorma-plugin-openapi (0.1.7)
       asciidoctor
       ceradoc (~> 3.0.1)
       ceradoc-adoc (~> 2.0.38)
       ceradoc-markdown (~> 1.0.18)
-      lutaml-model (~> 0.8.159)
-      lutaml-openapi (~> 0.1.3)
+      lutaml-model (~> 0.8.185)
+      lutaml-openapi (~> 0.1.7)
     metanorma-plugin-plantuml (1.0.17)
       asciidoctor
     metanorma-release (0.2.28)
       relaton (~> 3.1.1)
       thor (~> 1.0)
-    metanorma-ribose (2.9.2)
+    metanorma-ribose (2.9.3)
       metanorma-generic (~> 3.5.1)
-    metanorma-standoc (3.5.32)
+    metanorma-standoc (3.5.40)
       addressable (~> 2.8)
       asciidoctor (~> 2.0.0)
       base64
@@ -769,31 +920,34 @@ GEM
       svg_conform (~> 0.2.7)
       uri
       vectory (~> 0.13, >= 0.13.2)
-    metanorma-taste (1.1.17)
+    metanorma-taste (1.1.31)
       lutaml-model (~> 0.8.156)
-    metanorma-un (0.12.21)
+    metanorma-un (0.12.26)
       iso-639
+      lutaml-model (~> 0.8.196)
       metanorma-standoc (~> 3.5.7)
+      rhoella (~> 0.1)
+      rhoella-cldr (~> 0.1)
       roman-numerals
-      twitter_cldr
-    metanorma-utils (2.0.13)
+    metanorma-utils (2.0.16)
       asciidoctor (>= 2)
       concurrent-ruby
       csv
       htmlentities (~> 4.3.4)
       logger
+      moxml
       nokogiri (>= 1.11)
       sterile (~> 1.0.14)
       uuidtools
-    mime-types (3.7.0)
+    mime-types (3.7.1)
       logger
       mime-types-data (~> 3.2025, >= 3.2025.0507)
-    mime-types-data (3.2026.1103)
+    mime-types-data (3.2026.1129)
     mini_portile2 (2.8.9)
     minitest (6.1.0)
       drb (~> 2.0)
       prism (>= 1.5, < 3)
-    mml (2.4.8)
+    mml (2.4.10)
       lutaml-model (~> 0.8.155)
       moxml (~> 0.6.1)
     mn-requirements (0.5.17)
@@ -802,9 +956,9 @@ GEM
       metanorma-utils (>= 2.0.0)
       tsort
       uri
-    mn2pdf (2.74)
+    mn2pdf (2.78)
     mnconvert (1.89.0)
-    moxml (0.6.19)
+    moxml (0.6.34)
     multi_json (1.21.2)
     net-http (0.10.0)
       net-protocol (>= 0.3.0)
@@ -845,9 +999,9 @@ GEM
     octokit (10.0.0)
       faraday (>= 1, < 3)
       sawyer (~> 0.9)
-    ogc-gml (1.2.3)
+    ogc-gml (1.2.5)
       lutaml-model (~> 0.8.159)
-      nokogiri (~> 1.19)
+      moxml (~> 0.6)
     omml (0.2.12)
       lutaml-model (~> 0.8.155)
       moxml (~> 0.6.1)
@@ -858,35 +1012,40 @@ GEM
       lutaml-model (~> 0.8)
       marcel (~> 1.0)
       rexml (~> 3.3)
+    openmath (0.2.1)
+      leptris (~> 1.9)
+      lutaml-model (~> 0.8)
+      moxml (~> 0.6.1)
     ostruct (0.6.3)
     ox (2.14.30)
       bigdecimal (>= 3.0)
     paint (2.3.0)
     parallel (1.28.0)
-    parsanol (1.5.22)
+    parsanol (1.5.38)
       rb_sys (~> 0.9.39)
-    parsanol (1.5.22-aarch64-linux)
-    parsanol (1.5.22-aarch64-linux-musl)
-    parsanol (1.5.22-arm-linux)
-    parsanol (1.5.22-arm-linux-musl)
-    parsanol (1.5.22-arm64-darwin)
-    parsanol (1.5.22-x64-mingw-ucrt)
-    parsanol (1.5.22-x64-mingw32)
+    parsanol (1.5.38-aarch64-linux)
+    parsanol (1.5.38-aarch64-linux-musl)
+    parsanol (1.5.38-arm-linux)
+    parsanol (1.5.38-arm-linux-musl)
+    parsanol (1.5.38-arm64-darwin)
+    parsanol (1.5.38-x64-mingw-ucrt)
+    parsanol (1.5.38-x64-mingw32)
       rb_sys (~> 0.9.39)
-    parsanol (1.5.22-x86_64-darwin)
-    parsanol (1.5.22-x86_64-linux)
-    parsanol (1.5.22-x86_64-linux-musl)
+    parsanol (1.5.38-x86_64-darwin)
+    parsanol (1.5.38-x86_64-linux)
+    parsanol (1.5.38-x86_64-linux-musl)
     parslet (2.0.0)
     plane1converter (0.0.1)
     plist (3.7.2)
-    plurimath (0.11.20)
-      amath (>= 0.2.0, < 0.3)
+    plurimath (0.12.3)
+      amath (>= 0.2.2, < 0.3)
       bigdecimal
       htmlentities
       latexmath (~> 1.0)
       lutaml-model (~> 0.8.155)
       mml (~> 2.4.2)
       omml (~> 0.2.5)
+      openmath (~> 0.2.1)
       ostruct
       ox
       parsanol (~> 1.3, >= 1.3.116)
@@ -923,11 +1082,11 @@ GEM
     prism (2.1.0-x86_64-linux-musl)
     process_executer (4.1.3)
       track_open_instances (~> 0.1)
-    pubid (2.0.55)
+    pubid (2.0.62)
       benchmark
       lutaml-model (~> 0.8)
       parsanol (~> 1.5.0)
-    public_suffix (7.0.5)
+    public_suffix (7.1.0)
     racc (1.8.1)
     rack (3.2.9)
     rainbow (3.1.1)
@@ -959,7 +1118,7 @@ GEM
     readline (0.0.4)
       reline
     regexp_parser (2.13.4)
-    relaton (3.1.13)
+    relaton (3.1.20)
       addressable (~> 2.8)
       algolia (~> 2.3.0)
       base64 (~> 0.3)
@@ -997,7 +1156,6 @@ GEM
       sqlite3 (~> 2.10)
       thor
       thor-hollaback
-      twitter_cldr
       uri
       w3c_api (~> 0.3.3)
       yeptris (~> 0.6.51)
@@ -1009,17 +1167,20 @@ GEM
     reline (0.7.0)
       io-console (~> 0.5)
     rexml (3.4.4)
-    rfcxml (0.4.5)
+    rfcxml (0.4.6)
       lutaml-model (~> 0.8.0)
-      nokogiri
+    rhoella (0.2.1)
+      bigdecimal
+    rhoella-cldr (0.2.2)
     roman-numerals (0.3.0)
-    rouge (4.7.0)
+    rouge (5.1.0)
+      strscan (~> 3.1)
     ruby-graphviz (1.2.5)
       rexml
     ruby-progressbar (1.13.0)
     rubyntlm (0.6.8)
       base64
-    rubyzip (3.7.0)
+    rubyzip (3.7.1)
     sass-embedded (1.108.2)
       google-protobuf (~> 4.31)
       rake (~> 13.3)
@@ -1065,6 +1226,8 @@ GEM
       rdf (~> 3.3)
       sparql (~> 3.3)
       sxp (~> 2.0)
+    shale (1.3.0)
+      bigdecimal
     simpleidn (0.3.0)
     singleton (0.3.0)
     socksify (1.8.1)
@@ -1101,7 +1264,7 @@ GEM
       bigdecimal
       lutaml-model (~> 0.8.18)
       mml (~> 2.4.0)
-    suma (0.5.58)
+    suma (0.5.68)
       base64
       expressir (>= 2.4.75)
       glossarist (~> 2.8, >= 2.8.7)
@@ -1115,11 +1278,11 @@ GEM
       svg_conform (>= 0.1.0)
       table_tennis
       thor (>= 0.20)
-    svg_conform (0.2.10)
+    svg_conform (0.2.12)
       lens_core (~> 0.1)
+      leptris (~> 1.9)
       lutaml-model (~> 0.8.155)
       moxml (~> 0.6.0)
-      nokogiri (~> 1.16)
       rainbow
       table_tennis
       thor
@@ -1144,11 +1307,6 @@ GEM
     tokenizer (0.3.0)
     track_open_instances (0.1.15)
     tsort (0.2.0)
-    twitter_cldr (6.14.0)
-      base64
-      camertron-eprun
-      cldr-plurals-runtime-rb (~> 1.1)
-      tzinfo
     tzinfo (2.0.6)
       concurrent-ruby (~> 1.0)
     tzinfo-data (1.2026.6)
@@ -1182,7 +1340,7 @@ GEM
       lutaml-model (~> 0.8.0)
       mml (~> 2.4.0)
       unitsdb (~> 2.2.5)
-    uniword (1.7.11)
+    uniword (1.7.12)
       leptris (~> 1.9.429)
       logger
       lutaml-model (~> 0.8.176)
@@ -1201,51 +1359,50 @@ GEM
       marcel (~> 1.0)
       postsvg (~> 0.3)
       thor (~> 1.0)
-    w3c_api (0.3.5)
+    w3c_api (0.3.6)
       faraday (~> 2.7)
       faraday-follow_redirects (~> 0.5)
       faraday-retry (~> 2.0)
       lutaml-hal (~> 0.2.8)
       lutaml-model (~> 0.8.148)
-      nokogiri (~> 1.19)
       rainbow (~> 3.1)
       thor (~> 1.5)
     webrick (1.9.2)
     webrobots (0.1.3)
-    websocket-driver (0.9.0)
+    websocket-driver (0.9.2)
       base64
       websocket-extensions (>= 0.2.0)
     websocket-extensions (0.3.0)
-    xmi (0.7.9)
+    xmi (0.7.10)
       lutaml-model (~> 0.8.159)
-      nokogiri (~> 1.19)
-    yeptris (0.6.86.0)
+      moxml (~> 0.6)
+    yeptris (0.6.104.0)
       ffi (~> 1.15)
-    yeptris (0.6.86.0-aarch64-linux)
+    yeptris (0.6.104.0-aarch64-linux)
       ffi (~> 1.15)
-    yeptris (0.6.86.0-aarch64-linux-musl)
+    yeptris (0.6.104.0-aarch64-linux-musl)
       ffi (~> 1.15)
-    yeptris (0.6.86.0-arm-linux-eabihf)
+    yeptris (0.6.104.0-arm-linux-eabihf)
       ffi (~> 1.15)
-    yeptris (0.6.86.0-arm-linux-musleabihf)
+    yeptris (0.6.104.0-arm-linux-musleabihf)
       ffi (~> 1.15)
-    yeptris (0.6.86.0-arm64-darwin)
+    yeptris (0.6.104.0-arm64-darwin)
       ffi (~> 1.15)
-    yeptris (0.6.86.0-powerpc64le-linux)
+    yeptris (0.6.104.0-powerpc64le-linux)
       ffi (~> 1.15)
-    yeptris (0.6.86.0-riscv64-linux-gnu)
+    yeptris (0.6.104.0-riscv64-linux-gnu)
       ffi (~> 1.15)
-    yeptris (0.6.86.0-s390x-linux)
+    yeptris (0.6.104.0-s390x-linux)
       ffi (~> 1.15)
-    yeptris (0.6.86.0-x64-mingw-ucrt)
+    yeptris (0.6.104.0-x64-mingw-ucrt)
       ffi (~> 1.15)
-    yeptris (0.6.86.0-x64-mingw32)
+    yeptris (0.6.104.0-x64-mingw32)
       ffi (~> 1.15)
-    yeptris (0.6.86.0-x86_64-darwin)
+    yeptris (0.6.104.0-x86_64-darwin)
       ffi (~> 1.15)
-    yeptris (0.6.86.0-x86_64-linux)
+    yeptris (0.6.104.0-x86_64-linux)
       ffi (~> 1.15)
-    yeptris (0.6.86.0-x86_64-linux-musl)
+    yeptris (0.6.104.0-x86_64-linux-musl)
       ffi (~> 1.15)
 
 PLATFORMS
@@ -1283,10 +1440,10 @@ PLATFORMS
 
 DEPENDENCIES
   debug
-  metanorma-cli!
+  metanorma-cli
   metanorma-plateau (~> 1.3)
   metanorma-plugin-lutaml (~> 0.7)
   sassc-embedded
 
 BUNDLED WITH
-  4.1.1
+  4.0.20
