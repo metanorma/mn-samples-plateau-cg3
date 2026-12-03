@@ -38,17 +38,17 @@ image::../../sources/images/EAID_B3580287_BE44_4ad6_8DCC_DE1A29D52A4D.png[]
 [[toc4_25_03_01_01]]
 ====== DmGeometricAttribute
 
-lutaml_klass_table::../models/20260323_CityGML_3.0_Consolidated_Draft.qea[package="urc",name="DmGeometricAttribute",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../../sources/xmi/plateau_all_packages_export.xmi[package="urc",name="DmGeometricAttribute",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 [[toc4_25_03_01_02]]
 ====== DmElement
 
-lutaml_klass_table::../models/20260323_CityGML_3.0_Consolidated_Draft.qea[package="urc",name="DmElement",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../../sources/xmi/plateau_all_packages_export.xmi[package="urc",name="DmElement",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 [[toc4_25_03_01_03]]
 ====== DmAnnotation
 
-lutaml_klass_table::../models/20260323_CityGML_3.0_Consolidated_Draft.qea[package="urc",name="DmAnnotation",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../../sources/xmi/plateau_all_packages_export.xmi[package="urc",name="DmAnnotation",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 
 [[toc4_25_04]]
