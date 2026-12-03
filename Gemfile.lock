@@ -1,45 +1,3 @@
-GIT
-  remote: https://github.com/metanorma/metanorma-cli.git
-  revision: 5b81a4a21d0dba3c39e4694a675785afcc75072f
-  branch: main
-  specs:
-    metanorma-cli (1.18.10)
-      canon (>= 0.2.12)
-      expressir (~> 2.5.0)
-      git (>= 3.0)
-      isodoc (~> 3.7.18)
-      liquid (~> 5)
-      lutaml-model (~> 0.8.176)
-      metanorma (~> 2.5.25)
-      metanorma-bipm (~> 2.9.1)
-      metanorma-cc (~> 2.9.1)
-      metanorma-core (~> 0.2.9)
-      metanorma-document (~> 0.5.11)
-      metanorma-gb (~> 1.5.9)
-      metanorma-generic (~> 3.5.3)
-      metanorma-iec (~> 2.9.1)
-      metanorma-ieee (~> 1.7.2)
-      metanorma-ietf (~> 3.7.16)
-      metanorma-iho (~> 1.4.8)
-      metanorma-iso (~> 3.5.29)
-      metanorma-itu (~> 2.9.3)
-      metanorma-jis (~> 1.2.3)
-      metanorma-m3aawg (~> 2.2.6)
-      metanorma-ogc (~> 2.10.1)
-      metanorma-oiml (>= 0.1.0)
-      metanorma-plateau (~> 1.3.2)
-      metanorma-plugin-lutaml (~> 0.7.80)
-      metanorma-release (~> 0.2.27)
-      metanorma-ribose (~> 2.9.1)
-      metanorma-standoc (~> 3.5.23)
-      metanorma-taste (~> 1.1.12)
-      metanorma-un (~> 0.12.20)
-      mnconvert (~> 1.89)
-      relaton (~> 3.1.8)
-      socksify
-      suma (~> 0.5)
-      uri
-
 GEM
   remote: https://rubygems.org/
   specs:
@@ -87,6 +45,7 @@ GEM
       bindata (~> 2.5)
       fractor (~> 0.1)
       thor (~> 1.3)
+    camertron-eprun (2.0.1)
     canon (0.3.131)
       diff-lcs
       json
@@ -456,7 +415,7 @@ GEM
       lutaml-model (~> 0.8)
       moxml (~> 0.6)
       thor (~> 1.3)
-    fontist (3.0.43)
+    fontist (3.0.44)
       down (~> 5.0)
       excavate (~> 1.0, >= 1.0.3)
       fontisan (~> 0.4, >= 0.4.48)
@@ -745,8 +704,9 @@ GEM
       webrick (~> 1.7)
       webrobots (~> 0.1.2)
     memo_wise (1.13.0)
-    metanorma (2.5.29)
+    metanorma (2.5.30)
       asciidoctor
+      camertron-eprun
       concurrent-ruby
       csv
       fontist (~> 3.0)
@@ -759,11 +719,48 @@ GEM
       mn2pdf (~> 2)
       nokogiri
       relaton (~> 3.1.1)
-    metanorma-bipm (2.9.4)
+    metanorma-bipm (2.9.6)
       metanorma-generic (~> 3.5.1)
       metanorma-iso (>= 3.4.2)
-    metanorma-cc (2.9.4)
+      plurimath (~> 0.12)
+    metanorma-cc (2.9.5)
       metanorma-generic (~> 3.5.1)
+    metanorma-cli (1.18.11)
+      canon (>= 0.2.12)
+      expressir (~> 2.5.0)
+      git (>= 3.0)
+      isodoc (~> 3.7.28)
+      liquid (~> 5.14.0)
+      lutaml-model (~> 0.8.176)
+      metanorma (~> 2.5.30)
+      metanorma-bipm (~> 2.9.3)
+      metanorma-cc (~> 2.9.2)
+      metanorma-core (~> 0.2.15)
+      metanorma-document (~> 0.5.19)
+      metanorma-gb (~> 1.5.10)
+      metanorma-generic (~> 3.5.4)
+      metanorma-iec (~> 2.9.2)
+      metanorma-ieee (~> 1.7.3)
+      metanorma-ietf (~> 3.7.27)
+      metanorma-iho (~> 1.4.11)
+      metanorma-iso (~> 3.5.31)
+      metanorma-itu (~> 2.9.4)
+      metanorma-jis (~> 1.2.4)
+      metanorma-m3aawg (~> 2.2.7)
+      metanorma-ogc (~> 2.10.2)
+      metanorma-oiml (>= 0.1.0)
+      metanorma-plateau (~> 1.3.4)
+      metanorma-plugin-lutaml (~> 0.7.80)
+      metanorma-release (~> 0.2.27)
+      metanorma-ribose (~> 2.9.2)
+      metanorma-standoc (~> 3.5.23)
+      metanorma-taste (~> 1.1.26)
+      metanorma-un (~> 0.12.21)
+      mnconvert (~> 1.89)
+      relaton (~> 3.1.18)
+      socksify
+      suma (~> 0.5.45)
+      uri
     metanorma-core (0.2.15)
       asciidoctor
       metanorma-taste (~> 1.1.0)
@@ -785,7 +782,7 @@ GEM
       pubid (~> 2.0.3)
       relaton (~> 3.1.1)
       sts (~> 0.6.15)
-    metanorma-gb (1.5.13)
+    metanorma-gb (1.5.16)
       gb-agencies (~> 0.0.4)
       htmlentities (~> 4.3.4)
       isodoc (~> 3.7)
@@ -816,10 +813,10 @@ GEM
     metanorma-iho (1.4.13)
       metanorma-generic (~> 3.5.1)
       pubid (~> 2.0, >= 2.0.30)
-    metanorma-iso (3.5.38)
+    metanorma-iso (3.5.48)
       base64
       isodoc (~> 3.7, >= 3.7.21)
-      metanorma-document (~> 0.5.17)
+      metanorma-document (~> 0.5.21)
       metanorma-standoc (>= 3.4.2)
       mnconvert (~> 1.14)
       pubid (~> 2.0.3)
@@ -827,13 +824,14 @@ GEM
       tokenizer (~> 0.3.0)
       unitsdb (~> 2.2.14)
       uniword (~> 1.7.6)
-    metanorma-itu (2.9.7)
+    metanorma-itu (2.9.9)
       isodoc (>= 3.7.21)
       metanorma-iso (>= 3.4.2)
       metanorma-standoc (>= 3.4.2)
+      plurimath (~> 0.12)
       pubid (~> 2.0.3)
       tzinfo-data
-    metanorma-jis (1.2.7)
+    metanorma-jis (1.2.9)
       japanese_calendar (~> 0)
       liquid (~> 5.4)
       metanorma-iso (>= 3.4.2)
@@ -842,7 +840,7 @@ GEM
       rhoella (~> 0.1)
       rhoella-cldr (~> 0.1)
       uniword (~> 1.5)
-    metanorma-m3aawg (2.2.9)
+    metanorma-m3aawg (2.2.10)
       htmlentities (~> 4.3.4)
       metanorma-generic (~> 3.5.1)
       thread_safe
@@ -853,7 +851,7 @@ GEM
       metanorma-iso (>= 3.4.2)
       metanorma-plugin-openapi (~> 0.1.3)
       metanorma-standoc (>= 3.4.2)
-    metanorma-oiml (0.1.7)
+    metanorma-oiml (0.1.8)
       liquid (>= 5.0)
       lutaml-model (~> 0.8.0)
       metanorma-document (~> 0.5.17)
@@ -863,7 +861,7 @@ GEM
       moxml (~> 0.6.0)
       sts (>= 0.5.6)
       thor (>= 1.2)
-    metanorma-plateau (1.3.7)
+    metanorma-plateau (1.3.9)
       metanorma-jis (>= 1.1.6)
     metanorma-plugin-glossarist (0.5.12)
       asciidoctor
@@ -924,8 +922,9 @@ GEM
       vectory (~> 0.13, >= 0.13.2)
     metanorma-taste (1.1.31)
       lutaml-model (~> 0.8.156)
-    metanorma-un (0.12.23)
+    metanorma-un (0.12.26)
       iso-639
+      lutaml-model (~> 0.8.196)
       metanorma-standoc (~> 3.5.7)
       rhoella (~> 0.1)
       rhoella-cldr (~> 0.1)
@@ -1022,19 +1021,19 @@ GEM
       bigdecimal (>= 3.0)
     paint (2.3.0)
     parallel (1.28.0)
-    parsanol (1.5.37)
+    parsanol (1.5.38)
       rb_sys (~> 0.9.39)
-    parsanol (1.5.37-aarch64-linux)
-    parsanol (1.5.37-aarch64-linux-musl)
-    parsanol (1.5.37-arm-linux)
-    parsanol (1.5.37-arm-linux-musl)
-    parsanol (1.5.37-arm64-darwin)
-    parsanol (1.5.37-x64-mingw-ucrt)
-    parsanol (1.5.37-x64-mingw32)
+    parsanol (1.5.38-aarch64-linux)
+    parsanol (1.5.38-aarch64-linux-musl)
+    parsanol (1.5.38-arm-linux)
+    parsanol (1.5.38-arm-linux-musl)
+    parsanol (1.5.38-arm64-darwin)
+    parsanol (1.5.38-x64-mingw-ucrt)
+    parsanol (1.5.38-x64-mingw32)
       rb_sys (~> 0.9.39)
-    parsanol (1.5.37-x86_64-darwin)
-    parsanol (1.5.37-x86_64-linux)
-    parsanol (1.5.37-x86_64-linux-musl)
+    parsanol (1.5.38-x86_64-darwin)
+    parsanol (1.5.38-x86_64-linux)
+    parsanol (1.5.38-x86_64-linux-musl)
     parslet (2.0.0)
     plane1converter (0.0.1)
     plist (3.7.2)
@@ -1170,7 +1169,7 @@ GEM
     rexml (3.4.4)
     rfcxml (0.4.6)
       lutaml-model (~> 0.8.0)
-    rhoella (0.2.0)
+    rhoella (0.2.1)
       bigdecimal
     rhoella-cldr (0.2.2)
     roman-numerals (0.3.0)
@@ -1265,7 +1264,7 @@ GEM
       bigdecimal
       lutaml-model (~> 0.8.18)
       mml (~> 2.4.0)
-    suma (0.5.67)
+    suma (0.5.68)
       base64
       expressir (>= 2.4.75)
       glossarist (~> 2.8, >= 2.8.7)
@@ -1341,7 +1340,7 @@ GEM
       lutaml-model (~> 0.8.0)
       mml (~> 2.4.0)
       unitsdb (~> 2.2.5)
-    uniword (1.7.11)
+    uniword (1.7.12)
       leptris (~> 1.9.429)
       logger
       lutaml-model (~> 0.8.176)
@@ -1441,7 +1440,7 @@ PLATFORMS
 
 DEPENDENCIES
   debug
-  metanorma-cli!
+  metanorma-cli
   metanorma-plateau (~> 1.3)
   metanorma-plugin-lutaml (~> 0.7)
   sassc-embedded
