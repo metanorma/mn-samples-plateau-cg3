@@ -23,10 +23,19 @@ jobs:
       # Gemfile.lock is committed: install exactly what it pins
       BUNDLE_FROZEN: "true"
     steps:
+      # The runner image has no swap since 2026-12; the pinned action's swapoff on an empty name fails (exit 16)
       - name: Set up Swap Space
-        uses: pierotofy/set-swap-space@v1.0
-        with:
-          swap-size-gb: 11 # Adds 11GB of virtual memory
+        run: |
+          current=$(swapon --noheadings --show=NAME | tail -n 1)
+          if [ -n "$current" ] && [ -f "$current" ]; then
+            sudo swapoff "$current"
+            sudo rm -f "$current"
+          fi
+          sudo fallocate -l 11G /swapfile
+          sudo chmod 600 /swapfile
+          sudo mkswap /swapfile
+          sudo swapon /swapfile
+          free -h
 
       - name: Checkout
         uses: actions/checkout@v4
