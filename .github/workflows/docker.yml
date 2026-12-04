@@ -57,6 +57,7 @@ jobs:
           artifact-name: mn
           cache-site-for-manifest: metanorma.yml
           cache-extra-input: |
+            Gemfile.lock
             sources/xmi/**
             sources/liquid_templates/**
             sources/guidance/**
