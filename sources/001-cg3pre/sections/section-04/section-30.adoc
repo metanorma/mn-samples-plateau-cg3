@@ -39,125 +39,125 @@ image::../../sources/images/EAID_5D063860_5A70_4cd9_A91B_4F365EC4984D.png[]
 [[toc4_30_02_01_01]]
 ====== GM_Point
 
-lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="Geometric primitive",name="GM_Point",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="3D都市モデル::空間スキーマ::Geometric primitive",name="GM_Point",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 [[toc4_30_02_01_02]]
 ====== GM_OrientablePrimitive
 
-lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="Geometric primitive",name="GM_OrientablePrimitive",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="3D都市モデル::空間スキーマ::Geometric primitive",name="GM_OrientablePrimitive",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 [[toc4_30_02_01_03]]
 ====== GM_OrientableCurve
 
-lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="Geometric primitive",name="GM_OrientableCurve",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="3D都市モデル::空間スキーマ::Geometric primitive",name="GM_OrientableCurve",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 [[toc4_30_02_01_04]]
 ====== GM_Curve
 
-lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="Geometric primitive",name="GM_Curve",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="3D都市モデル::空間スキーマ::Geometric primitive",name="GM_Curve",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 [[toc4_30_02_01_05]]
 ====== GM_Ring
 
-lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="Geometric primitive",name="GM_Ring",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="3D都市モデル::空間スキーマ::Geometric primitive",name="GM_Ring",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 [[toc4_30_02_01_06]]
 ====== GM_SurfaceBoundary
 
-lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="Geometric primitive",name="GM_SurfaceBoundary",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="3D都市モデル::空間スキーマ::Geometric primitive",name="GM_SurfaceBoundary",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 [[toc4_30_02_01_07]]
 ====== GM_OrientableSurface
 
-lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="Geometric primitive",name="GM_OrientableSurface",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="3D都市モデル::空間スキーマ::Geometric primitive",name="GM_OrientableSurface",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 [[toc4_30_02_01_08]]
 ====== GM_Surface
 
-lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="Geometric primitive",name="GM_Surface",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="3D都市モデル::空間スキーマ::Geometric primitive",name="GM_Surface",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 [[toc4_30_02_01_09]]
 ====== GM_Shell
 
-lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="Geometric primitive",name="GM_Shell",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="3D都市モデル::空間スキーマ::Geometric primitive",name="GM_Shell",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 [[toc4_30_02_01_10]]
 ====== GM_SolidBoundary
 
-lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="Geometric primitive",name="GM_SolidBoundary",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="3D都市モデル::空間スキーマ::Geometric primitive",name="GM_SolidBoundary",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 [[toc4_30_02_01_11]]
 ====== GM_Solid
 
-lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="Geometric primitive",name="GM_Solid",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="3D都市モデル::空間スキーマ::Geometric primitive",name="GM_Solid",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 [[toc4_30_02_01_12]]
 ====== GM_CompositeCurve
 
-lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="Geometric complex",name="GM_CompositeCurve",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="3D都市モデル::空間スキーマ::Geometric complex",name="GM_CompositeCurve",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 [[toc4_30_02_01_13]]
 ====== GM_CompositeSurface
 
-lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="Geometric complex",name="GM_CompositeSurface",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="3D都市モデル::空間スキーマ::Geometric complex",name="GM_CompositeSurface",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 [[toc4_30_02_01_14]]
 ====== GM_PointRef
 
-lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="Coordinate geometry",name="GM_PointRef",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="3D都市モデル::空間スキーマ::Coordinate geometry",name="GM_PointRef",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 [[toc4_30_02_01_15]]
 ====== GM_LineString
 
-lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="Coordinate geometry",name="GM_LineString",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="3D都市モデル::空間スキーマ::Coordinate geometry",name="GM_LineString",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 [[toc4_30_02_01_16]]
 ====== GM_Polygon
 
-lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="Coordinate geometry",name="GM_Polygon",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="3D都市モデル::空間スキーマ::Coordinate geometry",name="GM_Polygon",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 [[toc4_30_02_01_17]]
 ====== GM_PolyhedralSurface
 
-lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="Coordinate geometry",name="GM_PolyhedralSurface",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="3D都市モデル::空間スキーマ::Coordinate geometry",name="GM_PolyhedralSurface",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 [[toc4_30_02_01_18]]
 ====== GM_TriangulatedSurface
 
-lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="Coordinate geometry",name="GM_TriangulatedSurface",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="3D都市モデル::空間スキーマ::Coordinate geometry",name="GM_TriangulatedSurface",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 [[toc4_30_02_01_19]]
 ====== GM_Tin
 
-lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="Coordinate geometry",name="GM_Tin",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="3D都市モデル::空間スキーマ::Coordinate geometry",name="GM_Tin",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 [[toc4_30_02_01_20]]
 ====== DirectPosition
 
-lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="Coordinate geometry",name="DirectPosition",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="3D都市モデル::空間スキーマ::Coordinate geometry",name="DirectPosition",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 [[toc4_30_02_01_21]]
 ====== GM_Position
 
-lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="Coordinate geometry",name="GM_Position",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="3D都市モデル::空間スキーマ::Coordinate geometry",name="GM_Position",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 [[toc4_30_02_01_22]]
 ====== GM_PointArray
 
-lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="Coordinate geometry",name="GM_PointArray",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="3D都市モデル::空間スキーマ::Coordinate geometry",name="GM_PointArray",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 [[toc4_30_02_01_23]]
 ====== GM_MultiPoint
 
-lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="Geometric aggregates",name="GM_MultiPoint",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="3D都市モデル::空間スキーマ::Geometric aggregates",name="GM_MultiPoint",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 [[toc4_30_02_01_24]]
 ====== GM_MultiCurve
 
-lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="Geometric aggregates",name="GM_MultiCurve",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="3D都市モデル::空間スキーマ::Geometric aggregates",name="GM_MultiCurve",template="../../sources/liquid_templates/_klass_table.liquid"]
 
 [[toc4_30_02_01_25]]
 ====== GM_MultiSurface
 
-lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="Geometric aggregates",name="GM_MultiSurface",template="../../sources/liquid_templates/_klass_table.liquid"]
+lutaml_klass_table::../models/20261126_CityGML_3.0_Consolidated_Draft.qea[package="3D都市モデル::空間スキーマ::Geometric aggregates",name="GM_MultiSurface",template="../../sources/liquid_templates/_klass_table.liquid"]
 
