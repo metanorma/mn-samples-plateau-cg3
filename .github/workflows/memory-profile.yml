@@ -47,7 +47,7 @@ jobs:
           JAVA_OPTS: "-Xmx5g"
         run: |
           mkdir -p out
-          bundle exec ruby -r ci/mem_instrument.rb \
+          bundle exec ruby -r ./ci/mem_instrument.rb \
             -e 'load Gem.bin_path("metanorma-cli", "metanorma")' -- \
             compile sources/001-cg3pre/document.adoc -x xml -o out \
             --agree-to-terms --continue-without-fonts
