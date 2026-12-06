@@ -1,0 +1,60 @@
+name: memory-profile
+
+# Diagnostic only: compiles the semantic stage of one document with a
+# process memory profile (ci/mem_instrument.rb) and uploads the log, to see
+# how much of the compile's peak memory sits at each stage boundary.
+# It never runs on main.
+
+on:
+  push:
+    branches: [ diag/memory-profile-semantic ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  profile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      # Gemfile.lock is committed: install exactly what it pins
+      BUNDLE_FROZEN: "true"
+    steps:
+      - name: Set up Swap Space
+        uses: actionhippie/swap-space@0cffa893f224708cfb6b011690d8ba819d69c10f # v1.1.0
+        with:
+          size: 11G
+
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          submodules: true
+
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.4"
+          working-directory: .
+          bundler-cache: true
+
+      - name: Print Metanorma version
+        run: bundle exec metanorma --version
+
+      - name: Compile the semantic stage of 001-cg3pre under the memory profile
+        env:
+          MEMPROFILE_LOG: memory-profile.log
+          JAVA_OPTS: "-Xmx5g"
+        run: |
+          mkdir -p out
+          bundle exec ruby -r ci/mem_instrument.rb \
+            -e 'load Gem.bin_path("metanorma-cli", "metanorma")' -- \
+            compile sources/001-cg3pre/document.adoc -x xml -o out \
+            --agree-to-terms --continue-without-fonts
+
+      - name: Upload the memory profile
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: memory-profile
+          path: memory-profile.log
