@@ -23,11 +23,22 @@ jobs:
       # Gemfile.lock is committed: install exactly what it pins
       BUNDLE_FROZEN: "true"
     steps:
-      # pierotofy/set-swap-space@v1.0 fails on the swap-less runner image (swapoff on an empty name, exit 16)
+      # actionhippie/swap-space treats an existing zram swap device as a swap
+      # file and fails trying to remove/allocate it; create /swapfile directly
+      # and only remove regular-file swaps.
       - name: Set up Swap Space
-        uses: actionhippie/swap-space@0cffa893f224708cfb6b011690d8ba819d69c10f # v1.1.0
-        with:
-          size: 11G
+        run: |
+          for current in $(swapon --noheadings --show=NAME); do
+            if [ -f "$current" ]; then
+              sudo swapoff "$current"
+              sudo rm -f "$current"
+            fi
+          done
+          sudo fallocate -l 11G /swapfile
+          sudo chmod 600 /swapfile
+          sudo mkswap /swapfile
+          sudo swapon /swapfile
+          free -h
 
       - name: Checkout
         uses: actions/checkout@v4
