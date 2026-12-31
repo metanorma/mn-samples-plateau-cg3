@@ -56,7 +56,7 @@ jobs:
         run: bundle exec metanorma --version
 
       - name: Cache or generate Metanorma XML
-        uses: actions-mn/build-and-publish@v2
+        uses: actions-mn/build-and-publish@v1
         timeout-minutes: 150
         env:
           JAVA_OPTS: "-Xmx5g"
